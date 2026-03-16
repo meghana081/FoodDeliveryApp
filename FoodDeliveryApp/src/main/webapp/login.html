@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Login - TapFoods</title>
+
+<style>
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to right, #ff4d4d, #ff944d);
+}
+
+/* Navbar */
+.navbar {
+    background-color: white;
+    padding: 15px 40px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #ff4d4d;
+}
+
+/* Center container */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 85vh;
+}
+
+/* Login Card */
+.login-card {
+    background-color: white;
+    padding: 40px;
+    width: 380px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.login-card h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Input fields */
+.input-group {
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #555;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #ff4d4d;
+    box-shadow: 0 0 5px rgba(255,77,77,0.3);
+}
+
+/* Login Button */
+.btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #ff4d4d;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #e60000;
+}
+
+/* Register text */
+.register {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 14px;
+}
+
+.register a {
+    color: #ff4d4d;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register a:hover {
+    text-decoration: underline;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="navbar">
+    🍽️ TapFoods
+</div>
+
+<div class="container">
+    <div class="login-card">
+        <h2>Login to Your Account</h2>
+
+        <form action="login" method="post">
+
+            <div class="input-group">
+                <label>Email</label>
+                <input type="email" name="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" name="password" placeholder="Enter your password" required>
+            </div>
+
+            <button type="submit" class="btn">Login</button>
+
+        </form>
+
+        <div class="register">
+            Don't have an account?
+            <a href="register.html">Register</a>
+        </div>
+    </div>
+</div>
+
+
+</body>
+</html>
